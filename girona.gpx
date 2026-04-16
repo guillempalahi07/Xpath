@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1"
+     creator="Institut Montilivi"
+     xmlns="http://www.topografix.com/GPX/1/1">
+     
+  <metadata> <!-- informació general de la ruta -->
+    <name>Volta urbana per Girona</name>
+    <time>2026-03-24T09:00:00Z</time> <!-- timestamp, data i hora en format ISO8601 -->
+  </metadata>
+
+  <wpt lat="41.98714" lon="2.82556"> <!-- punt d'interès -->
+    <ele>85.0</ele>
+    <name>Catedral de Girona</name>
+    <extensions> <!-- informació addicional del punt d'interès -->
+      <icon>icons/icon-blue.png</icon> <!-- icona personalitzada per al punt d'interès -->
+      <image>img/cathedral.jpg</image> <!-- imatge personalitzada per al punt d'interès --> 
+    </extensions>
+  </wpt>
+
+  <wpt lat="41.99815" lon="2.81762">
+    <name>Parc de la Devesa</name>
+    <ele>67.0</ele>
+    <extensions>
+      <icon>icons/icon-green.png</icon>
+      <image>img/devesa.jpg</image>
+    </extensions>
+  </wpt>
+
+  <wpt lat="41.98645" lon="2.82670"> 
+    <name>Banys Àrabs</name>
+    <ele>82.0</ele>
+    <extensions>
+      <icon>icons/icon-red.png</icon>
+      <image>img/banys_arabs.jpg</image>
+    </extensions>
+  </wpt>
+
+  <trk> <!-- pista -->
+
+    <name>Ruta centre històric de Girona</name>
+
+    <trkseg> <!-- seqüència de punts de la pista -->
+     
+      <trkpt lat="41.98347" lon="2.82493"> <!-- punt de de la pista -->
+        <ele>70.0</ele> <!-- nota: la elevació va en un altre element -->
+        <time>2026-03-24T09:00:00Z</time> <!-- timestamp, data i hora en format ISO8601 -->
+      </trkpt>
+
+      <trkpt lat="41.98432" lon="2.82540">
+        <ele>72.0</ele>
+        <time>2026-03-24T09:03:00Z</time>
+      </trkpt>
+
+      <trkpt lat="41.98510" lon="2.82591">
+        <ele>75.0</ele>
+        <time>2026-03-24T09:06:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98612" lon="2.82615">
+        <ele>79.0</ele>
+        <time>2026-03-24T09:09:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98705" lon="2.82570">
+        <ele>84.0</ele>
+        <time>2026-03-24T09:12:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98790" lon="2.82490">
+        <ele>80.0</ele>
+        <time>2026-03-24T09:15:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98850" lon="2.82370">
+        <ele>77.0</ele>
+        <time>2026-03-24T09:18:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98920" lon="2.82240">
+        <ele>74.0</ele>
+        <time>2026-03-24T09:21:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99030" lon="2.82090">
+        <ele>70.0</ele>
+        <time>2026-03-24T09:24:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99210" lon="2.81930">
+        <ele>68.0</ele>
+        <time>2026-03-24T09:27:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99400" lon="2.81810">
+        <ele>67.0</ele>
+        <time>2026-03-24T09:30:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99620" lon="2.81750">
+        <ele>66.0</ele>
+        <time>2026-03-24T09:33:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99810" lon="2.81760">
+        <ele>67.0</ele>
+        <time>2026-03-24T09:36:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99680" lon="2.81940">
+        <ele>68.0</ele>
+        <time>2026-03-24T09:39:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99490" lon="2.82120">
+        <ele>69.0</ele>
+        <time>2026-03-24T09:42:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99270" lon="2.82340">
+        <ele>72.0</ele>
+        <time>2026-03-24T09:45:00Z</time>
+      </trkpt>
+      <trkpt lat="41.99080" lon="2.82490">
+        <ele>75.0</ele>
+        <time>2026-03-24T09:48:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98880" lon="2.82580">
+        <ele>81.0</ele>
+        <time>2026-03-24T09:51:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98670" lon="2.82660">
+        <ele>83.0</ele>
+        <time>2026-03-24T09:54:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98480" lon="2.82580">
+        <ele>74.0</ele>
+        <time>2026-03-24T09:57:00Z</time>
+      </trkpt>
+      <trkpt lat="41.98347" lon="2.82493">
+        <ele>70.0</ele>
+        <time>2026-03-24T10:00:00Z</time>
+      </trkpt>
+
+    </trkseg>
+
+  </trk>
+
+</gpx>
